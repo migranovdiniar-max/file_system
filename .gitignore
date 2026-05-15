@@ -1,0 +1,21 @@
+# Скомпилированные файлы
+*.o
+*.out
+*.exe
+build/
+
+# Логи и временные файлы
+Superblock.txt
+*.log
+
+# Файлы редакторов
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Бинарный файл ФС
+filesystem
+myfs
+EOF
